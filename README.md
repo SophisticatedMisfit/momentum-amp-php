@@ -12,7 +12,7 @@ It covers:
 ## Installation
 
 ```bash
-composer require your-vendor/momentum-amp-php
+composer require sophisticatedmisfit/momentum-amp-php
 ```
 
 Until the package is on Packagist, install it straight from GitHub:
@@ -20,10 +20,10 @@ Until the package is on Packagist, install it straight from GitHub:
 ```json
 {
     "repositories": [
-        { "type": "vcs", "url": "https://github.com/your-vendor/momentum-amp-php" }
+        { "type": "vcs", "url": "https://github.com/SophisticatedMisfit/momentum-amp-php" }
     ],
     "require": {
-        "your-vendor/momentum-amp-php": "^1.0"
+        "sophisticatedmisfit/momentum-amp-php": "^1.0"
     }
 }
 ```

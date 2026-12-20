@@ -1,5 +1,5 @@
 {
-    "name": "your-vendor/momentum-amp-php",
+    "name": "sophisticatedmisfit/momentum-amp-php",
     "description": "Unofficial PHP client for the Momentum AMP Public API (JWT auth, OData lists, REST endpoints).",
     "type": "library",
     "license": "MIT",
